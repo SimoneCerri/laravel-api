@@ -7,7 +7,6 @@ use App\Http\Controllers\Admin\ProjectController;
 use App\Http\Controllers\Admin\TypeController; //add \Admin to path
 use App\Http\Controllers\Admin\TechnologyController;
 use App\Http\Controllers\EmailController;
-use App\Models\Lead;
 
 /*
 |--------------------------------------------------------------------------
@@ -46,11 +45,6 @@ Route::middleware('auth')->group(function () {
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
     Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
-});
-
-Route::get('/mailable', function () {
-    $lead = Lead::find(1);
-    return new App\Mail\NewLeadMessage($lead);
 });
 
 require __DIR__ . '/auth.php';
