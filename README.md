@@ -1,6 +1,6 @@
 # Portfolio API and back office
 
-Laravel 10 application with two sides: a private admin area to manage portfolio projects, and a public JSON API that a separate front end reads.
+Laravel 12 application with two sides: a private admin area to manage portfolio projects, and a public JSON API that a separate front end reads.
 
 The front end is [vite-boolfolio](https://github.com/SimoneCerri/vite-boolfolio), a Vue 3 app.
 
@@ -69,11 +69,11 @@ Deleting a type keeps its projects and clears their type. Deleting a project or 
 
 ## Stack
 
-PHP 8.1, Laravel 10, MySQL, Eloquent, Blade, Laravel Breeze, Bootstrap 5, Sass, Vite.
+PHP 8.2, Laravel 12, MySQL, Eloquent, Blade, Laravel Breeze, Bootstrap 5, Sass, Vite.
 
 ## Run it locally
 
-You need PHP 8.1+, Composer, Node.js and MySQL.
+You need PHP 8.2+, Composer, Node.js and MySQL.
 
 ```bash
 git clone https://github.com/SimoneCerri/laravel-api.git
